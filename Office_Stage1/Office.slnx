@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Office.Lib/Office.Lib.csproj" />
+  <Project Path="Office.App/Office.App.csproj" />
+  <Project Path="Office.Test/Office.Test.csproj" />
+</Solution>

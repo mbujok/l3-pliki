@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <DefineConstants>$(DefineConstants);STAGE1</DefineConstants>
+    <!-- STAGE2 i STAGE3: brak poleceń na dostarczonym zdjęciu. -->
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "YGCblJuc8uI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rbujo\\Downloads\\Office_Stage1_rozwiazanie\\Office_Stage1\\Office.Lib\\Office.Lib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rbujo\\.nuget\\packages\\testably.abstractions\\10.0.0\\testably.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\rbujo\\.nuget\\packages\\testably.abstractions.filesystem.interface\\10.0.0-pre.1\\testably.abstractions.filesystem.interface.10.0.0-pre.1.nupkg.sha512",
+    "C:\\Users\\rbujo\\.nuget\\packages\\testably.abstractions.interface\\10.0.0-pre.1\\testably.abstractions.interface.10.0.0-pre.1.nupkg.sha512",
+    "C:\\Users\\rbujo\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\rbujo\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\rbujo\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
