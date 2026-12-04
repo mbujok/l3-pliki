@@ -1,0 +1,14 @@
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\bin\Debug\net10.0\Snapshot.exe
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\bin\Debug\net10.0\Snapshot.deps.json
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\bin\Debug\net10.0\Snapshot.runtimeconfig.json
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\bin\Debug\net10.0\Snapshot.dll
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\bin\Debug\net10.0\Snapshot.pdb
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.AssemblyInfoInputs.cache
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.AssemblyInfo.cs
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.csproj.CoreCompileInputs.cache
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.dll
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\refint\Snapshot.dll
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.pdb
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\Snapshot.genruntimeconfig.cache
+C:\Users\rbujo\Desktop\P3\Snapshot\Snapshot\obj\Debug\net10.0\ref\Snapshot.dll
